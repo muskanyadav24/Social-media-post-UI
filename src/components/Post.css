@@ -1,0 +1,246 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.postCard{
+    width: 500px;
+    aspect-ratio: 1/1;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px auto;
+}
+
+.postCard-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-img{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    border: 3px solid #e83636;
+    background-color: aliceblue;
+    overflow: hidden;
+}
+.profile-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.postCard-body{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(102, 162, 214);
+    margin-top: 10px;
+    overflow: hidden;
+
+}
+.postCard-body img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.action-buttons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.left{
+    display: flex;
+    gap: 10px;
+}
+.right{
+    display: flex;
+    gap: 10px;
+}
+
+.comments{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.comments .le{
+    display: flex;
+    width: 100%;
+}
+.comments .le input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #ccc;
+    border: none;
+    outline: none;
+    color: black;
+}
+.comments .ri{
+    display: flex;
+    gap: 10px;
+}
+.comments .ri button{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background-color: #e83636;
+    color: white;
+    cursor: pointer;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f0f0f;
+    font-family: sans-serif;
+}
+
+.postCard {
+    width: 420px;
+    background: #1b1b1b;
+    margin: 30px auto;
+    border-radius: 10px;
+    padding: 15px;
+    color: white;
+}
+
+.postCard-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.postCard-body {
+    width: 100%;
+    height: 350px;
+    margin-top: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.postCard-body img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.icon {
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.comment-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    justify-content: space-between;
+}
+
+/* .comment-section{
+margin-top:10px;
+display:flex;
+flex-direction:column;
+gap:10px;
+} */
+
+.no-comment {
+    opacity: 0.6;
+    font-size: 14px;
+}
+
+.comment-card {
+    display: flex;
+    gap: 10px;
+    background: #2a2a2a;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.comment-profile img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-content {
+    flex: 1;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.username {
+    font-weight: 600;
+}
+
+.time {
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+.comment-actions {
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.comments {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.comments input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: white;
+    outline: none;
+}
+
+.comments button {
+    padding: 10px;
+    border: none;
+    background: #3897f0;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
