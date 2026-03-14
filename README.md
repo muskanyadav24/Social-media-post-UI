@@ -1,16 +1,56 @@
-# React + Vite
+# 📱 Social Media Post UI (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Social Media Post UI** built with **React.js** that simulates basic social media interactions like liking posts, saving posts, and adding comments.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* ❤️ Like / Unlike post
+* 🔖 Save / Unsave post
+* 💬 Add comments
+* ✏️ Edit comments
+* 🗑️ Delete comments
+* ❤️ Like comments
+* 📱 Responsive layout
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript
+* CSS
+* Font Awesome Icons
 
-## Expanding the ESLint configuration
+## 📸 Project Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project demonstrates a **basic social media feed interface** where users can interact with posts similar to popular social media platforms.
+
+
+## 🚀 How to Run
+
+1. Clone the repository
+2. Install dependencies
+3. Run the development server
+
+```bash
+npm install
+npm run dev
+```
+
+Then open in browser:
+
+```
+http://localhost:5173
+```
+
+## 📚 Learning Purpose
+
+This project was built to practice **React concepts** such as:
+
+* Components
+* Props
+* State management
+* Event handling
+* Conditional rendering
+
+---
+
+⭐ If you like this project, feel free to star the repository!
