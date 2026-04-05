@@ -22,6 +22,8 @@ A simple **Social Media Post UI** built with **React.js** that simulates basic s
 ## 📸 Project Preview
 
 This project demonstrates a **basic social media feed interface** where users can interact with posts similar to popular social media platforms.
+<img width="1920" height="3660" alt="post" src="https://github.com/user-attachments/assets/e7556f50-2ef9-4b62-b94d-b171b3979968" />
+
 
 ## 🚀 How to Run
 
